@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ctrl Freak — Cyber Threats &amp; Spot the Phish</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Chakra+Petch:wght@600;700&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=League+Spartan:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+
+    <div class="header-wrap">
+      <header class="site-header">
+        <div class="nav-container">
+          <a href="index.html" class="brand-btn" aria-label="Ctrl Freak Home">
+            <span class="ctrl-keycap">Ctrl</span>
+            <span class="brand-freak">Freak</span>
+          </a>
+
+          <nav class="nav-tabs" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-tab">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+              </svg>
+              <span>Home</span>
+            </a>
+
+            <a href="about.html" class="nav-tab">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" />
+                <line x1="12" y1="11" x2="12" y2="16" />
+                <circle cx="12" cy="8" r="0.8" fill="currentColor" />
+              </svg>
+              <span>About</span>
+            </a>
+
+            <a href="threats.html" class="nav-tab active" aria-current="page">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13 2L4.5 13.5H11l-1 8.5L19.5 10.5H13L13 2z" />
+              </svg>
+              <span>Threats</span>
+            </a>
+
+            <a href="cia-triad.html" class="nav-tab">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3.5L21 19.5H3L12 3.5z" />
+              </svg>
+              <span>CIA Triad &amp; Ethics</span>
+            </a>
+
+            <a href="digital-citizenship.html" class="nav-tab">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 12.5l5 5L19.5 7" />
+              </svg>
+              <span>Digital Citizenship</span>
+            </a>
+          </nav>
+        </div>
+      </header>
+    </div>
+
+    <main class="main-stage">
+      <section aria-labelledby="threats-title">
+        <div class="inline-heading-row">
+          <h1 id="threats-title" class="page-heading">
+            Learn about <span class="txt-lime">Cyber Threats!</span>
+          </h1>
+          <span class="subtitle-pill">&bull; Common cyber threats you might encounter.</span>
+        </div>
+
+        <div class="threats-stage">
+          <div class="threats-col">
+            <article class="threat-card card-blue hover-lift">
+              <div class="threat-card-head">
+                <span class="radio-dot" aria-hidden="true"></span>
+                <h2>Phishing</h2>
+              </div>
+              <p>Fake messages and links designed to trick people into sharing personal information.</p>
+            </article>
+
+            <article class="threat-card card-purple hover-lift">
+              <div class="threat-card-head">
+                <span class="radio-dot" aria-hidden="true"></span>
+                <h2>Malware</h2>
+              </div>
+              <p>Harmful software designed to corrupt the device of the user to access information.</p>
+            </article>
+          </div>
+
+          <div class="art-stage warning-art">
+            <svg viewBox="0 0 260 245" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D glowing blue-periwinkle warning triangle with exclamation mark">
+              <defs>
+                <linearGradient id="wBack" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#8AB4FF" />
+                  <stop offset="100%" stop-color="#3B6CF5" />
+                </linearGradient>
+                <linearGradient id="wFront" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#E6F0FF" />
+                  <stop offset="55%" stop-color="#B9D0FF" />
+                  <stop offset="100%" stop-color="#8AB2FF" />
+                </linearGradient>
+                <linearGradient id="wRing" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#5B88FF" />
+                  <stop offset="100%" stop-color="#295BF2" />
+                </linearGradient>
+              </defs>
+              <path d="M104 28 C115 10, 141 10, 152 28 L240 182 C251 200, 238 222, 217 222 H43 C22 222, 9 200, 20 182 Z" fill="url(#wBack)" />
+              <path d="M116 24 C127 6, 153 6, 164 24 L244 172 C255 190, 242 212, 221 212 H59 C38 212, 25 190, 36 172 Z" fill="url(#wFront)" stroke="#FFFFFF" stroke-width="2" />
+              <path d="M140 50 L218 190 H62 Z" fill="none" stroke="url(#wRing)" stroke-width="14" stroke-linejoin="round" />
+              <path d="M132 82 C132 76, 148 76, 148 82 L145 142 C145 147, 135 147, 135 142 Z" fill="url(#wRing)" />
+              <circle cx="140" cy="166" r="10" fill="url(#wRing)" />
+            </svg>
+          </div>
+
+          <div class="threats-col">
+            <article class="threat-card card-lime hover-lift">
+              <div class="threat-card-head">
+                <span class="radio-dot" aria-hidden="true"></span>
+                <h2>Cyberbullying</h2>
+              </div>
+              <p>Repeated harmful behavior toward another person through digital platforms.</p>
+            </article>
+
+            <article class="threat-card card-purple hover-lift">
+              <div class="threat-card-head">
+                <span class="radio-dot" aria-hidden="true"></span>
+                <h2>Purple Team Defense</h2>
+              </div>
+              <p>A collaborative approach that combines both attack and defense simulation.</p>
+            </article>
+          </div>
+        </div>
+
+        <p class="threats-quote">Think before you click.</p>
+      </section>
+
+      <section aria-labelledby="phish-title">
+        <div class="phish-heading-row">
+          <h2 id="phish-title" class="page-heading">Try to Spot the Phish</h2>
+          <svg class="fish-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 14 C10 26, 12 42, 26 48 C39 54, 52 44, 54 34 C46 38, 36 39, 28 33 C22 28, 22 20, 26 14 C22 14, 19 14, 16 14 Z" fill="#D7FF46" />
+            <path d="M18 14 C15 8, 22 4, 26 10 C22 11, 20 12, 18 14 Z" fill="#B5E026" />
+            <path d="M14 26 C8 22, 6 30, 12 34 Z" fill="#B5E026" />
+            <circle cx="42" cy="40" r="2.6" fill="#1A2A00" />
+            <path d="M32 45 C35 43, 36 40, 35 37" stroke="#1A2A00" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="phish-grid">
+          <div class="phish-inspector-box">
+            <input type="checkbox" id="flag-all" class="sr-only" />
+            <input type="checkbox" id="flag-urgent" class="sr-only" />
+            <input type="checkbox" id="flag-sender" class="sr-only" />
+            <input type="checkbox" id="flag-link" class="sr-only" />
+
+            <div class="inspector-top">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="23" cy="20" r="13" stroke="#D7FF46" stroke-width="4" />
+                <line x1="14" y1="30" x2="6" y2="41" stroke="#D7FF46" stroke-width="5" stroke-linecap="round" />
+              </svg>
+              <div>
+                <h3 class="inspector-title">Phish Inspector</h3>
+                <p class="inspector-sub">SAMPLE FAKE SCHOOL ACCOUNT EMAIL</p>
+              </div>
+            </div>
+
+            <div class="email-paper">
+              <p class="email-subject">
+                Subject:
+                <label for="flag-urgent" class="flag-target flag-urgent">
+                  Urgent &mdash; Verify Your School Account<span class="flag-pill">Urgent Wording</span>
+                </label>
+              </p>
+              <p class="email-body">
+                The school&rsquo;s system recently encountered an issue. School accounts may be
+                <label for="flag-urgent" class="flag-target flag-urgent">suspended<span class="flag-pill">Urgent</span></label>.
+                All students are affected and are required to
+                <label for="flag-urgent" class="flag-target flag-urgent">confirm their details immediately<span class="flag-pill">Urgent Demand</span></label>.
+                Click the link attached to proceed.
+              </p>
+              <p class="email-link-line">
+                <label for="flag-link" class="flag-target flag-link">
+                  <span class="fake-email-link">https://phish-link-that-looks-authentic.example</span>
+                  <span class="flag-pill">Unfamiliar Link</span>
+                </label>
+              </p>
+              <p>
+                Sender:
+                <label for="flag-sender" class="flag-target flag-sender">
+                  school-support@unverified-mail.example<span class="flag-pill">Unfamiliar Sender</span>
+                </label>
+              </p>
+            </div>
+
+            <div class="red-flags-row">
+              <div>
+                <p class="red-flags-label">RED FLAGS:</p>
+                <p class="red-flags-text">
+                  <label for="flag-urgent" class="flag-trigger">Urgent wordings</label>,
+                  <label for="flag-sender" class="flag-trigger">unfamiliar sender</label>,
+                  <label for="flag-link" class="flag-trigger">login request to an unfamiliar link</label>.
+                </p>
+              </div>
+              <label for="flag-all" class="bang-btn" title="Click to highlight all red flags">!!!</label>
+            </div>
+          </div>
+
+          <aside class="what-to-do-card card-blue hover-lift">
+            <div class="what-to-do-head">
+              <span class="radio-dot" aria-hidden="true"></span>
+              <h3>What to do?</h3>
+            </div>
+            <ol class="what-to-do-list">
+              <li>01. Check the sender&rsquo;s address/email.</li>
+              <li>02. Look for pressuring tones or urgent demands.</li>
+              <li>03. Do not open links immediately, especially if its domain is unfamiliar.</li>
+              <li>04. Verify information with trusted officials/faculty of the school.</li>
+            </ol>
+          </aside>
+        </div>
+
+        <p class="phish-footer-note">
+          Take a moment to pause, examine, and report suspicious messages.
+        </p>
+      </section>
+    </main>
+
+    <div class="footer-wrap">
+      <footer class="site-footer">
+        <div class="footer-left">
+          <details class="lang-details">
+            <summary class="lang-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" />
+                <ellipse cx="12" cy="12" rx="4.5" ry="9.5" />
+                <line x1="2.5" y1="12" x2="21.5" y2="12" />
+                <path d="M4.5 7.5h15M4.5 16.5h15" />
+              </svg>
+              <span>English &#9662;</span>
+            </summary>
+            <div class="lang-menu">
+              <div class="lang-option selected"><span>English (EN)</span><span>&#10003;</span></div>
+              <div class="lang-option"><span>Filipino (TL)</span><span></span></div>
+            </div>
+          </details>
+          <p class="copyright-line">Copyright &copy; 2026 CtrlFreak</p>
+        </div>
+
+        <div class="footer-right">
+          <a href="index.html" class="brand-btn brand-btn--sm" aria-label="Ctrl Freak Home">
+            <span class="ctrl-keycap">Ctrl</span>
+            <span class="brand-freak">Freak</span>
+          </a>
+          <p class="footer-tagline">
+            &ldquo;Stay in <span class="txt-blue">control</span> of your <span class="txt-purple">digital</span> world.&rdquo;
+          </p>
+          <div class="footer-legal">
+            <a href="#privacy-modal" class="legal-link">Privacy Policy</a>
+            <span aria-hidden="true">|</span>
+            <a href="#terms-modal" class="legal-link">Terms of Use</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  </div>
+
+  <div class="modal-overlay" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <a href="#" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-box">
+      <h3 id="privacy-title">Privacy Policy</h3>
+      <p>Ctrl Freak is an educational cybersecurity awareness website created for student learning. This static website does not collect, store, or share any personal information.</p>
+      <div class="modal-actions">
+        <a href="#" class="btn-gray">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="terms-modal" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+    <a href="#" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-box">
+      <h3 id="terms-title">Terms of Use</h3>
+      <p>All cybersecurity lessons, CIA Triad guides, and sample phishing emails on Ctrl Freak are provided solely for educational awareness. The sample email address and URL in the Phish Inspector are fictional placeholders.</p>
+      <div class="modal-actions">
+        <a href="#" class="btn-gray">Close</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
